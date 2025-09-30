@@ -1,0 +1,2 @@
+# public
+ÇOK KULANIŞLI BİR PUBLİCK BOT İÇERİĞİNE Bİ GÖZ AT İSTERSEN
